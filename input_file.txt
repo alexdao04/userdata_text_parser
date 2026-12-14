@@ -1,0 +1,25 @@
+SOFT: Mozilla Firefox
+URL: https://100s-sg-studio.teleows.com
+USER: 2141213328
+PASS: Mn@544059995
+
+SOFT: Mozilla Firefox
+URL: https://mobily.login.duosecurity.com
+USER: mnoor@mobily.com.sa
+PASS: Mn@544059995!
+
+SOFT: Mozilla Firefox
+URL: https://app.getgrass.io
+USER: Maqsoodn
+PASS: Mn@12345
+
+sometimes like:
+Profile: Profile 4
+Url: http://www.sastasundar.com/index.php/user/login
+User: 8260602542
+Password: 9007450283
+
+Profile: Profile 4
+Url: https://www.netflix.com/signup/regform
+User: mahendradash0077@gmail.com
+Password: !+u+ab+69GN
